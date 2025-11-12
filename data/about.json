@@ -1,0 +1,20 @@
+[
+  {
+    "id": "1",
+    "title": "Unity in Diversity",
+    "image_url": "/public/images/about_1.jpg",
+    "body": "ASEAN represents a remarkable tapestry of cultures, languages, and traditions across Southeast Asia. Our unity is not despite our diversity, but because of it. Each member nation brings unique strengths, perspectives, and contributions that enrich our collective identity. Together, we celebrate our shared heritage while honoring the distinct characteristics that make each nation special. This unity in diversity is the cornerstone of ASEAN's strength and resilience."
+  },
+  {
+    "id": "2",
+    "title": "Regional Cooperation",
+    "image_url": "/public/images/about_2.jpg",
+    "body": "ASEAN has established itself as a model of regional cooperation, fostering dialogue, collaboration, and mutual support among member states. Through various mechanisms including the ASEAN Summit, ministerial meetings, and working groups, we address common challenges and seize shared opportunities. Our commitment to peaceful resolution of disputes, economic integration, and people-to-people connectivity has created a stable and prosperous region that benefits all 650 million citizens."
+  },
+  {
+    "id": "3",
+    "title": "Shared Prosperity",
+    "image_url": "/public/images/about_3.jpg",
+    "body": "ASEAN's economic growth story is one of remarkable transformation. From a combined GDP of less than $100 billion in 1970, ASEAN has grown to become the world's fifth-largest economy with a GDP exceeding $3 trillion. Our commitment to shared prosperity means ensuring that economic development benefits all member states and their citizens. Through initiatives like the ASEAN Economic Community, we work to reduce poverty, create jobs, and build sustainable economies that can compete globally while maintaining our unique cultural identities."
+  }
+]

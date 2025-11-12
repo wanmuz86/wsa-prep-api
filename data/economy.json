@@ -1,0 +1,88 @@
+{
+  "title": "ASEAN Economic Overview",
+  "lastUpdated": "2025-01-15T00:00:00Z",
+  "countries": [
+    {
+      "country_code": "ID",
+      "country_name": "Indonesia",
+      "name": "Indonesia",
+      "gdp": 1319.1,
+      "growth": 5.1,
+      "rank_gdp": 1
+    },
+    {
+      "country_code": "TH",
+      "country_name": "Thailand",
+      "name": "Thailand",
+      "gdp": 505.0,
+      "growth": 3.2,
+      "rank_gdp": 2
+    },
+    {
+      "country_code": "SG",
+      "country_name": "Singapore",
+      "name": "Singapore",
+      "gdp": 466.8,
+      "growth": 2.1,
+      "rank_gdp": 3
+    },
+    {
+      "country_code": "MY",
+      "country_name": "Malaysia",
+      "name": "Malaysia",
+      "gdp": 430.9,
+      "growth": 4.5,
+      "rank_gdp": 4
+    },
+    {
+      "country_code": "PH",
+      "country_name": "Philippines",
+      "name": "Philippines",
+      "gdp": 401.5,
+      "growth": 5.6,
+      "rank_gdp": 5
+    },
+    {
+      "country_code": "VN",
+      "country_name": "Vietnam",
+      "name": "Vietnam",
+      "gdp": 408.8,
+      "growth": 6.5,
+      "rank_gdp": 6
+    },
+    {
+      "country_code": "MM",
+      "country_name": "Myanmar",
+      "name": "Myanmar",
+      "gdp": 75.6,
+      "growth": 2.8,
+      "rank_gdp": 7
+    },
+    {
+      "country_code": "KH",
+      "country_name": "Cambodia",
+      "name": "Cambodia",
+      "gdp": 29.4,
+      "growth": 5.2,
+      "rank_gdp": 8
+    },
+    {
+      "country_code": "LA",
+      "country_name": "Laos",
+      "name": "Laos",
+      "gdp": 19.1,
+      "growth": 3.5,
+      "rank_gdp": 9
+    },
+    {
+      "country_code": "BN",
+      "country_name": "Brunei",
+      "name": "Brunei",
+      "gdp": 14.0,
+      "growth": 1.2,
+      "rank_gdp": 10
+    }
+  ],
+  "totalGDP": 3669.2,
+  "unit": "USD billions"
+}

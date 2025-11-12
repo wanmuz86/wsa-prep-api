@@ -1,0 +1,104 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider      = "prisma-client-js"
+  binaryTargets = ["native", "debian-openssl-3.0.x"]
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id          String   @id @default(uuid())
+  email       String   @unique
+  passwordHash String
+  displayName String
+  avatarUrl   String?
+  createdAt   DateTime @default(now())
+
+  favorites Favorite[]
+  comments   Comment[]
+
+  @@map("users")
+}
+
+model Diary {
+  id          String   @id @default(uuid())
+  title       String
+  publisher   String
+  date        DateTime
+  thumbnailUrl String
+  excerpt     String
+  contentUrl  String
+  createdAt   DateTime @default(now())
+
+  @@map("diaries")
+}
+
+model Favorite {
+  id        String   @id @default(uuid())
+  userId    String
+  entityType String  // 'diary' | 'video' | 'photo'
+  entityId  String
+  createdAt DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, entityType, entityId])
+  @@map("favorites")
+}
+
+model Photo {
+  id        String   @id @default(uuid())
+  caption   String
+  uploader  String
+  imageUrl  String
+  views     Int      @default(0)
+  popularity Float   @default(0.0)
+  timestamp DateTime @default(now())
+
+  @@map("photos")
+}
+
+model Video {
+  id          String   @id @default(uuid())
+  title       String
+  durationSeconds Int
+  videoUrl    String
+  thumbnailUrl String?
+  views       Int      @default(0)
+  description String
+  timestamp   DateTime @default(now())
+
+  comments Comment[]
+
+  @@map("videos")
+}
+
+model Comment {
+  id         String   @id @default(uuid())
+  videoId    String
+  userId     String?
+  displayName String? // For anonymous comments
+  text       String
+  createdAt  DateTime @default(now())
+
+  video Video? @relation(fields: [videoId], references: [id], onDelete: Cascade)
+  user  User? @relation(fields: [userId], references: [id], onDelete: SetNull)
+
+  @@map("comments")
+}
+
+model ViewEvent {
+  id         String   @id @default(uuid())
+  entityType String   // 'photo' | 'video'
+  entityId   String
+  ipHash     String
+  createdAt  DateTime @default(now())
+
+  @@map("view_events")
+}
+

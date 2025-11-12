@@ -1,0 +1,82 @@
+[
+  {
+    "id": "1",
+    "title": "ASEAN Summit 2025 Opening Ceremony",
+    "duration": "15:30",
+    "views": 12500,
+    "timestamp": "2025-01-15T10:00:00Z",
+    "description": "The grand opening ceremony of the ASEAN Summit 2025, featuring cultural performances and keynote addresses from regional leaders.",
+    "video_url": "/public/videos/video_1.mp4",
+    "thumbnail_url": "/public/images/video_thumb_1.jpg"
+  },
+  {
+    "id": "2",
+    "title": "Economic Integration Panel Discussion",
+    "duration": "28:45",
+    "views": 8900,
+    "timestamp": "2025-01-16T09:00:00Z",
+    "description": "Leading economists and policymakers discuss the future of ASEAN economic integration and regional trade partnerships.",
+    "video_url": "/public/videos/video_2.mp4",
+    "thumbnail_url": "/public/images/video_thumb_2.jpg"
+  },
+  {
+    "id": "3",
+    "title": "Sustainable Development Goals Progress",
+    "duration": "22:15",
+    "views": 11200,
+    "timestamp": "2025-01-16T14:00:00Z",
+    "description": "A comprehensive review of ASEAN's progress toward achieving the UN Sustainable Development Goals.",
+    "video_url": "/public/videos/video_3.mp4",
+    "thumbnail_url": "/public/images/video_thumb_3.jpg"
+  },
+  {
+    "id": "4",
+    "title": "Youth Innovation Showcase",
+    "duration": "18:20",
+    "views": 15600,
+    "timestamp": "2025-01-17T11:00:00Z",
+    "description": "Young entrepreneurs and innovators from across ASEAN present their groundbreaking projects and ideas.",
+    "video_url": "/public/videos/video_4.mp4",
+    "thumbnail_url": "/public/images/video_thumb_4.jpg"
+  },
+  {
+    "id": "5",
+    "title": "Digital Transformation in ASEAN",
+    "duration": "25:10",
+    "views": 9800,
+    "timestamp": "2025-01-17T13:00:00Z",
+    "description": "Exploring how digital technologies are transforming economies and societies across Southeast Asia.",
+    "video_url": "/public/videos/video_5.mp4",
+    "thumbnail_url": "/public/images/video_thumb_5.jpg"
+  },
+  {
+    "id": "6",
+    "title": "Climate Action and Environmental Protection",
+    "duration": "31:25",
+    "views": 13400,
+    "timestamp": "2025-01-18T10:00:00Z",
+    "description": "ASEAN's commitment to climate action and environmental sustainability, featuring regional initiatives and partnerships.",
+    "video_url": "/public/videos/video_6.mp4",
+    "thumbnail_url": "/public/images/video_thumb_6.jpg"
+  },
+  {
+    "id": "7",
+    "title": "Cultural Heritage Preservation",
+    "duration": "19:45",
+    "views": 10700,
+    "timestamp": "2025-01-18T14:00:00Z",
+    "description": "Celebrating and preserving the rich cultural heritage of ASEAN member states.",
+    "video_url": "/public/videos/video_7.mp4",
+    "thumbnail_url": "/public/images/video_thumb_7.jpg"
+  },
+  {
+    "id": "8",
+    "title": "Healthcare Cooperation and Pandemic Response",
+    "duration": "27:30",
+    "views": 9200,
+    "timestamp": "2025-01-19T09:00:00Z",
+    "description": "Strengthening regional healthcare cooperation and lessons learned from pandemic response efforts.",
+    "video_url": "/public/videos/video_8.mp4",
+    "thumbnail_url": "/public/images/video_thumb_8.jpg"
+  }
+]

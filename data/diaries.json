@@ -1,0 +1,30 @@
+[
+  {
+    "id": "770e8400-e29b-41d4-a716-446655440001",
+    "title": "Day 1: Opening Ceremony",
+    "publisher": "ASEAN Secretariat",
+    "date": "2025-01-15T09:00:00Z",
+    "thumbnailUrl": "/public/images/diary1.png",
+    "excerpt": "The ASEAN Summit 2025 officially commenced with a grand opening ceremony...",
+    "contentUrl": "/data/diary1.html"
+  },
+  {
+    "id": "770e8400-e29b-41d4-a716-446655440002",
+    "title": "Day 2: Economic Discussions",
+    "publisher": "ASEAN Secretariat",
+    "date": "2025-01-16T09:00:00Z",
+    "thumbnailUrl": "/public/images/diary2.png",
+    "excerpt": "Delegates engaged in comprehensive discussions on regional economic integration...",
+    "contentUrl": "/data/diary2.html"
+  },
+  {
+    "id": "770e8400-e29b-41d4-a716-446655440003",
+    "title": "Day 3: Cultural Exchange",
+    "publisher": "ASEAN Secretariat",
+    "date": "2025-01-17T09:00:00Z",
+    "thumbnailUrl": "/public/images/diary3.png",
+    "excerpt": "A vibrant showcase of cultural diversity highlighted the third day...",
+    "contentUrl": "/data/diary3.html"
+  }
+]
+
